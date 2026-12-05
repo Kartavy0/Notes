@@ -16,9 +16,10 @@
 
 **Идентификация машины:** Фильтрация по широковещательным анонсам `browser.response_computer_name` указывает на зараженную станцию `10.10.1[.]128` (MAC: `00:22:fb:ec:7e:e7`, имя: `DESKTOP-4VGYQX7`).
 ![](Image/Pasted%20image%2020261205231041.png)
-Ip: `10.10.1[.]128`
-HostName: `DESKTOP-4VGYQX7`
-MAC-адрес: `00:22:fb:ec:7e:e7`
+* Ip: `10.10.1[.]128`
+* HostName: `DESKTOP-4VGYQX7`
+* MAC-адрес: `00:22:fb:ec:7e:e7`
+
 **Определение пользователя:** Фильтрация Kerberos-запросов (`kerberos.CNameString and !(kerberos.CNameString contains "$")`) выявляет учетную запись `bdiaz`.
 ![](Image/Pasted%20image%2020261205231357.png)
 **Извлечение артефакта:** Фильтрация по IP `107.175.82[.]242` и экспорт HTTP-объектов позволяют получить файл `runner_ilove.exe`
